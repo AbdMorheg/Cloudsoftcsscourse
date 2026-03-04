@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 5;
+  box-sizing: border-box;
+}
+/*padding*/
+#second {
+  background-image: url(/images/a.jpg);
+  background-size: cover;
+}
+
+.first {
+  width: 20%;
+  height: 75px;
+  background-color: rgba(61, 177, 217, 0.6);
+  padding: 17px; /* padding-top | padding-right | padding-bottom | padding-left */
+  /* margin: 5px; margin-top | margin-right | margin-bottom | margin-left */
+  margin-left: auto;
+  margin-right: auto; /* split the size into two section on the left and the right  */
+  border-radius: 20%; /* border-top-left-radius */
+  border-width: 2px;
+  border-color: black;
+  border-style: solid; /* dashed */
+  /* border: solid black 2px; */
+  /* border-top: solid green 2px; */
+  /* border-top-color: orange; */
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.first:hover {
+  border-color: brown;
+}
+
+span {
+  /* visibility: hidden | hidden the element from the page without delete it*/
+  display: inline-block; /* block | inline | inline-block | none : delete the element from the page */
+  background-color: bisque;
+  margin: 10px;
+  padding: 10px 2px;
+}
+
+/*------------------------------------------------------*/
+
+/*Groupinghtml-Styles*/
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.red,
+.green,
+.blue {
+  width: 200px;
+  height: 40px;
+  color: wheat;
+  text-align: center;
+  margin: 10px;
+}
+
+/*------------------------------------------------------*/
+
+/*nesttinghtml-Styles*/
+/* 
+div p { 
+  column-rule: red;
+} */
+
+.nestt p {
+  color: rebeccapurple;
+}
+
+/*------------------------------------------------------*/
+
+/*overflowhtml-Styles*/
+
+.overff {
+  width: 200px;
+  height: 200px;
+  background-color: rgba(61, 177, 217, 0.6);
+  overflow: scroll; /*visible - hidden - scroll
+   - auto: if I need th scroll will appear automatic*/
+}
+
+/*------------------------------------------------------*/
+
+/*texthtml-Styles*/
+
+.textt {
+  width: 200px;
+  padding: 10px;
+  text-decoration: underline; /*overline - line-through - none*/
+  text-transform: capitalize; /*lowercase - uppercase*/
+  /* letter-spacing: normal; the distance betwwen the letteres */
+  /* word-spacing: 10px; the distance betwwen the words */
+  /* text-align: center; left - right - center */
+  /* direction: ltr -ltr; */
+  /* img 
+     vertical-align: left - top - bottom; to put the text beside the image in three positiion */
+  /* line-height: normal; 2px the distance betwwen the lines  */
+}
+
+.textt:hover {
+  text-shadow: 2px 2px 2px red; /*Vertical-Horizontal-Blurry-Color
+   | Negative values ​​can be given to the parameters for the vertical and horizontal directions to raise the shadow to the top and far left. */
+}
+
+/*------------------------------------------------------*/
+
+/*fontshtml-Styles*/
+.fontss {
+  font-size: 20px;
+}
+.fontss p {
+  color: red;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 500;
+  font-size: 2em; /*em inherit from his parent directly | rem :inherit from html element*/
+  /* font-variant: small-caps; convert 
+  the letters to upper case and put all the sentence in lowercase */
+}
+
+/*------------------------------------------------------*/
+
+/*productsdiv-Styles*/
+
+.products {
+  background-color: antiquewhite;
+  padding: 5px;
+  border-radius: 20px;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.product {
+  text-align: center;
+  color: red;
+  float: left; /*left - right*/
+  width: calc(40%-10px);
+  padding: 5px;
+  margin: 5px;
+}
+.product button {
+  background-color: bisque;
+  border-radius: 20px;
+  border-width: 1px;
+}
+
+/* We must zero all elements after any float properties */
+
+.clear {
+  clear: both; /*both - left - right : The value is chosen based on the type of value assigned to float*/
+}
+.Cloudsoft {
+  font-family: "Playwrite NZ Basic", cursive;
+  margin: 5px;
+  padding: 5px;
+  text-align: center;
+  background-color: bisque;
+  border-radius: 20px;
+}
+
+/*------------------------------------------------------*/
+
+/*Position-Styles*/
+/* شرح خاصية النسبي */
+.red {
+  width: 150px;
+  padding: 5px;
+  background-color: antiquewhite;
+  color: black;
+  position: relative; /*static:default | realtive: put the destance for move
+  the element from his position  | */
+}
+
+.green {
+  background-color: green;
+  width: 150px;
+  padding: 5px;
+}
+/* red + .green to know the difference in reative state */
+
+/* شرح خاصية المطلق */
+.parent {
+  width: 300px;
+  height: 300px;
+  background-color: aqua;
+  position: relative;
+
+}
+.child {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(91, 37, 81);
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  /* عند وضع العنصر على خاصية مطلق في الابن سوف يتحرك خارج حدود الاب لمعالجة المشكلة تبقي عل
+ خاصية مطلق في الابن ونقوم بوضع نسبي في الاب فيقوم الابن بالتحرك ضمن حدو الاب  */
+}
+/* شرح خاصية الثابت */
+/* الاختلاف بين المطلق والثابت أن المطلق يتحرك ضمن حدود الاب اي ارتفاع وعرض الأب أم ال
+الثابت يتحرك ضمن حدود الصفحة ككل */
+.childd {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(91, 37, 81);
+  position: fixed;
+/*  تستخدم لتثبيت العنصر والاستخدام لمرور العناصر من خلفها عن طريق اعطاء القيمة للاعلى او الاسفل المراد التثبيت عليها 
+  position: sticky; */
+}

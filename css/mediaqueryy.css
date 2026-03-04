@@ -1,0 +1,58 @@
+* { 
+    box-sizing :border-box;
+    padding: 0; 
+    margin: 0;
+    
+    }
+
+.products {
+  background-color: bisque;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.product {
+  background-color: aquamarine;
+  margin: 5px;
+  padding: 5px;
+  width: 100%;
+  /* لاعطاء حجم كامل للعنصر يتم اعطاء العرض 100  بعد ذلك نلاحظ انه لايوجد اي تغير في الحجم  لاننا قمنا باعطاء
+    display: flex
+    لكي تاخذ العناصر كامل الحجمم يجب ااضفة خاصية  flex-wrap:wrap */
+  text-align: center;
+}
+
+/* Small devices */
+@media (min-width: 576px) {
+  .product {
+    background-color: rgb(168, 168, 211);
+    width: calc(50% - 30px);
+  }
+}
+
+/* Medium devices */
+@media (min-width: 768px) {
+  .product {
+    background-color: rgb(118, 128, 74);
+    width: calc(33.3% - 30px);
+  }
+}
+
+/* Large devices */
+@media (min-width: 992px) {
+  .product {
+    background-color: rgb(185, 216, 47);
+    width: calc(25% - 30px);
+  }
+}
+
+/* X-Large devices */
+
+@media (min-width: 1200px) {
+  .product {
+    background-color: rgb(39, 124, 102);
+    width: calc(20% - 30px);
+  }
+}

@@ -1,0 +1,61 @@
+/* الفر ق بين flex and grid
+flex :  تعمل على اتجاه واحد فقط عمودي او أفقي
+Grid : تعمل على الاتجاهين في نفس الوقت
+*/
+
+.parent {
+  background-color: antiquewhite;
+  padding: 10px;
+  width: 1000px;
+  height: 1000;
+  display: grid;
+  /*  يمكن إعطاء قيمة auto  اذا كانت قيمة وحيدة تأخذ االأعمدة عرض الأب  | يمكن تحديد العرض كنسبة مئوية أو ارقام ثابتة| عدد الأهمدة وعرض العمود */
+  /*اي بمعنى عمودين وعرض كل عمود  grid-template-columns: 100px 100px ; 100*/
+
+  /* يقوم بتوزيع المساحة بنااء على القيم العددية وبعد ذلك يقوم بأخذ قيمتي تلقائي والتقسيم على عرض المساحة المتبقية */
+  /* grid-template-columns: 50px auto auto 100px; */
+
+  /* fr : بياخد المساة المتبقية وبقسمها على العناصر اللي اخدت هي القيمة أما العناصر اللي قيمتها تلقائي بيعطيها مساحة على قدر حجم المحتوى على عكس عمل وجود تلقائي مع قيم عدددية كما ذكر ب في الخاصية السابقة
+ */
+  /* grid-template-columns: 1fr 1fr auto auto; */
+
+
+  /* يتم زيادة قيمة العمود الثالث بين قيمتين موضوعتين في خاصية minmax بناء على حجم المسافة المتبقية */
+  grid-template-columns: 100px 100px minmax(100px, 200px);
+
+  /* grid-template-columns: repeat(4, auto);
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 100px);
+  بناءا على عرض الحاوية الخاصة بالابناء يتم تقسيم المساحة وتحديد عدد الاعمدة
+  grid-template-columns: repeat(auto-fill, 100px);
+
+  يقوم بتقسيم المساحة بحيث لايتبقى اي كمية كمبيرة غير مشغولة حيث تم وضع 1fr لشغل كامل امساحة المتبقية في الحاوية
+   grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  */
+  gap: 10px;
+  justify-content: space-around;/*center- space-between | space-evenly |space-around | start | end */
+  align-content: center; /*center- space-between | space-evenly |space-around | start | end */
+
+
+
+  /* يتم اعطاء الصف الكامل والصف الثاني ارتفاع حسب قيمة عددية او نسبة مئوية */
+  grid-template-rows: 100px 80px;
+}
+
+
+
+
+
+.child {
+  background-color: rgb(161, 114, 52);
+  padding: 10px;
+  font-size: 25px;
+}
+.item1 {
+}
+.item2 {
+}
+.item3 {
+}
+.item4 {
+}

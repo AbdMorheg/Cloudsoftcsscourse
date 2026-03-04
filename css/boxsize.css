@@ -1,0 +1,55 @@
+:root {
+    --mainColor: rgb(213, 108, 22);
+    --mainPadding: 6px;
+    --secondaryColor: 12px;
+}
+
+/* box-sizing styles */
+.parent { 
+    background-color: antiquewhite;
+    padding: 5px;
+    width: 800px;
+    overflow: hidden;
+}
+
+.child { 
+    background-color: #cb8938;
+    float: left;   
+    width: 50%;
+    border: 2px solid #81561e;
+    box-sizing: border-box;
+}
+
+/* transation styles */
+
+.transationn { 
+    background-color: #81561e;
+    width: 150px;
+    height: 150px;
+    transition-duration: 2s;
+    /* transition-delay: 3s;| static:0 :  Wait a certain amount of time until the transition occurs according to the formats provided when the cursor was placed on it.  */
+    transition-property: background-color; /* يتم وضع العناصر التي سيتم تطبيق الخصائص عليها حيث أن جميع الخصائص المتبقيةة التي تم ضبطها عند وضع المؤشر عليها لن تتاثر بخواص الانتقال الشفاف*/
+    transition-timing-function: ease; /*ease : ينطلق بشكل سهل | ease-in | ease-out | ease-in-out:ينطلق سهل ويصل سهل | linear: ينطلق ويصل ويمشي بنفس الوقت*/
+    /* transition: all 2s ease ; all: اي جميع الخصائض التي تم وضعها في hover  */
+}
+
+/* variables */
+
+.transationn:hover { 
+    background-color: rgb(134, 106, 69);
+    margin-top: 20px;
+    border-radius: 50%;
+    
+}
+
+.mnt { 
+    background-color: var(--mainColor);
+    height: 100px;
+    width: 100px;
+}
+
+p { 
+    color: rgb(163, 146, 60);
+    border: 5px solid var(--mainColor);
+    padding: var(--secondaryColor);
+}

@@ -1,0 +1,110 @@
+/* ----------------------------------------------------- */
+/* Pseoude styles */
+* {
+  padding: 0;
+  margin: 5;
+  font-family: "Playwrite NZ Basic", cursive;
+}
+a:link {
+  color: rgb(13, 95, 95); /* The element has not been visited */
+}
+
+a:visited {
+  color: red; /* The element has been visited */
+}
+
+a:hover {
+  color: black;
+}
+/* label is coming directly after checkbox */
+:checked + label {
+  /* The purpose of its use is to perform a specific event when the element is clicked or selected */
+  color: rgb(106, 106, 26);
+  font-size: 20px;
+}
+
+/*when I put the cursor in the field to start the fill data, the background will convert to the choosed color*/
+/* .m-n:focus { 
+
+  background-color: rgb(200, 141, 53); } */
+
+/* All mandatory elements will take the values ​​indicated in parentheses */
+:required {
+  background-color: rgb(200, 141, 53);
+  border-radius: 20px;
+}
+/* input:read-only */
+:read-only {
+  background-color: rgb(221, 194, 155);
+}
+.pelement {
+  width: 500px;
+  background-color: #eedd99e4;
+  padding: 5px;
+}
+
+.pelement::first-letter {
+  background-color: rgb(165, 98, 11);
+  font-size: 22px;
+  padding: 2px;
+}
+
+.pelement::first-line {
+  background-color: rgb(183, 142, 88);
+  font-size: 22px;
+  padding: 2px;
+}
+
+::selection {
+  background-color: rgb(206, 222, 62);
+  color: rgb(100, 106, 50);
+}
+
+
+.beforeff {
+  width: 200px;
+  height: 100px;
+  background-color: rgb(183, 142, 88);
+  position: relative;
+  padding: 5px;
+}
+
+/* Please note that when using a dimension, 
+.beforeff ==> relative
+.beforeff::after ==>absolute
+the parent's primary type must be relative and the child's primary type must be absolute */
+.beforeff::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -15px;
+  width: 10px; /*for content*/
+  height: 100%; /*for content : the height equal total height for the parent*/
+
+  background-color: antiquewhite;
+}
+
+.ulmark::marker {
+  color: rgb(48, 40, 2);
+}
+
+li { 
+  padding: 5px;
+  position: relative;
+}
+
+
+/* To add content before a menu item */
+li::before { 
+  position: absolute;
+  left: -6px;
+  top: 16px;
+  content: "";
+  width: 0px;
+  height: 0px;
+  background-color: rgb(137, 81, 8);
+  border-radius: 50%;
+  border: 5px solid;
+  border-color: transparent yellowgreen black transparent;
+
+}

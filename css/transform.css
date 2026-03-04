@@ -1,0 +1,45 @@
+.parent {
+  background-color: bisque;
+  width: 200px;
+  height: 200px;
+  padding: 5px;
+  position: relative;
+}
+
+.parent:hover {
+  transition: all 1s;
+  transform: rotate(180deg) translatex(60px);;
+
+  /* تقوم بأخذ أبعاد عنقطة ارتكاز رئيسية لتحريك العنصر بناءا على هذه النقطة */
+  transform-origin: 90% 90%;
+
+  /* إزاحة عند الاقتراب من العنصر */
+  /* translate | translatex | translatey */
+  /* transform: translatex(50px);  */
+  /*1 turn القيمة الموجبة تعبر عن الدوران باتجاه عقارب الساعة |  يمكن اعطاء قيمة
+     مباشرة للدوران دورة كاملة 1*/
+  /* transform: rotate(30deg) translatex(60px); */
+
+  /* زيادة حجم العنصر | scale | scalex | scaley */
+  /* عند وضع قيمة سالبة علة محور العمودي او الافقي يقوم بتبديل العنصر من اليسار الة اليمين او العكس */
+  /* القيمة الافتراضية 1  */
+  /* transform: scalex(-1);  */
+
+  /* الانحراف  | skew | skewx | skewy*/
+  /* transform: skew(20deg, 20deg);  */
+
+  /* عبارة عن مزيج من عدة دوال : translate + skew + scale */
+  /* 1.scalex: 1 | 2.skewx | 3.skewy | 4.scaley: 1 | 5.translatex | 6.translatey  */
+  /* transform: matrix(1.3,0,0,1.2,0,0); */
+}
+
+.child {
+  border-radius: 50%;
+  position: absolute;
+  background-color: rgb(149, 97, 29);
+  width: 60px;
+  height: 60px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

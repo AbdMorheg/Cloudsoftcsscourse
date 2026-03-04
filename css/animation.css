@@ -1,0 +1,49 @@
+.parent {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(160, 128, 87);
+  margin: 100px auto;
+
+  /* تستخدم للربط مع لافريم الذي تم انشائه */
+  animation-name: change-width;
+  animation-duration: 4s;
+  /*   infinite | عدد مرات التكرار */
+  animation-iteration-count: 4;
+  /* لتطبيق حركة ناعمة عند الدخول والخروج */
+  animation-timing-function: ease-in-out;
+  /* بينتظر وقت معين بعدين بيرجع بعيد الحركة */
+  animation-delay: 0.23s;
+
+  /* تحديد اتجاه حركة التغيير */
+  animation-direction: reverse;
+ 
+
+}
+
+.parent:hover {
+     /* paused |   running |خاصية لضبط الحركة الخاصة بالانيمشين ويستفاد منها بشكل اساسي عند تطبيق هوفر على العنصر من خلال ضيط الخاصية على متوقف وعند تطبيق الهوفر يتم تشغيلها */
+    animation-play-state: paused;
+
+}
+
+/* اي حركة لها بداية ونهاية */
+
+@keyframes change-width {
+  /* from {
+    width: 100px;
+  }
+
+  to {
+    width: 200px;
+  } */
+
+  0% {
+    width: 100px;
+  }
+
+  100% {
+    width: 200px;
+  }
+
+  
+}

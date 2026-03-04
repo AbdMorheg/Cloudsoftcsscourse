@@ -1,0 +1,88 @@
+/* .parent 
+    background-color: antiquewhite;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    /*default: row : based on diretion for body: ltr -rtl 
+    | row-reverse: it reverse 
+    the direction for all element 
+    | column: It arranges the items from top to bottom. 
+    | column-reverse
+    */
+
+/* flex-wrap: nowrap;  */
+/*default:nowwrap : Each element is given a width equal to one-quarter of the parent element's width.
+     When adding more than four elements, the property 
+    does not move down a line but rather compresses the elements. 
+    | wrap : It drops items based on the size of the parent.
+    */
+
+/* تتعامل مع العناصر بشكل عرضي */
+/* justify-content: center;  */
+/*default: flex-start It maintains the left-to-right order of the elements.
+    | 
+    flex-end : It maintains the right-to-left order of the elements. 
+    | center :You place the elements in the middle, dividing 
+    the remaining space on both sides.
+    | space-between : It places the remaining unoccupied space between the elements, not on
+     their sides. 
+    |space-arround: It places the remaining unoccupied space between and on both sides of the element. 
+    */
+
+/* تتعامل مع العناصر بشكل عمودي   | لاتقوم بمد ارتفاع الابناء على كامل عرض الاب بشكل عمودي على الخواص المتبقية */
+/* align-items: stretch; */
+/* default : stretch : عند زيادة ارتفاع الاب يقوم الابناء يزيادة ارتفاعها بناءا على ارتفاع الاب لان هذا الخاصية تقوم بزيادة الاراتفاع بشكل عمودي 
+        | flex-start It maintains the elements in the top | تقوم بإعطاء ارتفاع للابن بناءا فقط على ارتفاع المحتوى الخاص بالابن على عكس خاصية stretch
+        | flex-end : It maintains the elements in the bellow. | تقوم بإعطاء ارتفاع للابن بناءا فقط على ارتفاع المحتوى الخاص بالابن على عكس خاصية stretch
+        | center : It maintains the elements in the middle. |  | تقوم بإعطاء ارتفاع للابن بناءا فقط على ارتفاع المحتوى الخاص بالابن على عكس خاصية stretch
+        
+    
+    */
+
+.parent {
+  background-color: antiquewhite;
+  padding: 10px;
+  width: 800px;
+  height: 250px;
+  display: flex;
+  align-items: end;
+}
+.child {
+  background-color: rgb(243, 181, 105);
+  width: 100px;
+  padding: 5px;
+  margin: 2px;
+  font-size: 20px;
+  text-align: center;
+
+  /* flex-grow: 1; */
+  /*القيمة الافتراضية صفر اي لاتنمو عند ضبط قيمة الخاصية على واحد تأخذ العناصر العرض المتبقي في الاب  بشكل متساوي فيما بينها*/
+  /* في حال اردنا عنصر ما ان يأخذ مساحة اكبر من الاخر يتم وضع الخصائص على العتصر نفسه */
+}
+
+.one {
+  flex-grow: 3;
+  /* القيمة الافتراضية هي واحد اي عند تصغير حاوية العناصر سوف تصغر جميع العناصر بنفس السوية لكن عند ضيطها على صفر سيحافظ النعصر
+  على العرض الذي تم غعطاؤه له */
+  flex-shrink: 0;
+  order: 0;
+  /* تقوم بترتيب العناصر حسب اتجاه الصفحة من اليسار الى اليمين بناءا عل الأولوية المعطاة */
+}
+
+.two {
+  flex-grow: 2;
+  flex-shrink: 3;
+  /* سوف يأخذ أولوية عن تصغغير الحاوية ليبدأ في تقليص الحجم الخاص به */
+  order: 2;
+}
+
+.three {
+  order: 3;
+  align-self: flex-start;
+  /* يقوم بضبط محاذاة العنصر على حدى */
+}
+
+.four {
+  order: 1;
+  align-self: center;
+}
